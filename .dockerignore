@@ -1,0 +1,16 @@
+**/node_modules
+**/dist
+**/.next
+**/.turbo
+**/*.log
+**/coverage
+.git
+.gitignore
+.kiro
+README.md
+tsconfig.json
+turbo.json
+.prettierrc
+.vscode
+apps/api/Dockerfile
+apps/web/Dockerfile
